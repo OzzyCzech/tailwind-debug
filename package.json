@@ -34,6 +34,9 @@
   },
   "devDependencies": {
     "np": "^12.1.1",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
+  },
+  "overrides": {
+    "tmp": "^0.2.7"
   }
 }
